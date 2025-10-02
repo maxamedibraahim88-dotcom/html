@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+  </head>
+  <body>
+    <h1>Contact Us</h1>
+    <form>
+      <label for="fullname">Full Name</label><br />
+      <input type="text" id="fullname" name="fullname" required /> <br />
+
+      <label for="email">Email</label><br />
+      <input type="email" id="email" name="email" required /><br />
+
+      <label for="password">Password</label> <br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        required
+        minlength="6"
+      /><br />
+
+      <label for="confirm">Confirm Password</label><br />
+      <input
+        type="password"
+        id="confirm"
+        name="confirm"
+        required
+        minlength="6"
+      />
+
+      <br />
+      <label for="dob">Date of Birth</label><br />
+      <input type="date" id="dob" name="dob" required /><br />
+
+      <label for="phone">Phone</label><br />
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="+252-61-1234567"
+      /><br />
+
+      <!-- Radio Buttons -->
+      <label>Gender</label>
+      <div class="radio-group">
+        <label
+          ><input type="radio" name="gender" value="male" required />
+          Male</label
+        >
+        <label
+          ><input type="radio" name="gender" value="female" /> Female</label
+        >
+        <label><input type="radio" name="gender" value="other" /> Other</label>
+      </div>
+
+      <!-- Checkboxes -->
+      <label>Interests</label>
+      <div class="checkbox-group">
+        <label
+          ><input type="checkbox" name="interests" value="sports" />
+          Sports</label
+        >
+        <label
+          ><input type="checkbox" name="interests" value="reading" />
+          Reading</label
+        >
+        <label
+          ><input type="checkbox" name="interests" value="technology" />
+          Technology</label
+        >
+        <label
+          ><input type="checkbox" name="interests" value="travel" />
+          Travel</label
+        >
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+    <div class="note">Already</div>
+  </body>
+</html>

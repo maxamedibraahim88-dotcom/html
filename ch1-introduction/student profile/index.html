@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap");
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #e0f7fa, #f4f6f8);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 850px;
+        width: 100%;
+        background: #fff;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .container:hover {
+        transform: translateY(-5px);
+      }
+
+      .profile {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .profile img {
+        width: 140px;
+        height: 140px;
+        border-radius: 50%;
+        border: 5px solid #00bcd4;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+      }
+      .profile img:hover {
+        transform: scale(1.08);
+      }
+
+      h1 {
+        margin-top: 15px;
+        color: #006666;
+        font-weight: 700;
+        font-size: 2rem;
+      }
+      h2 {
+        color: #009999;
+        margin: 25px 0 15px;
+        border-bottom: 2px solid #00bcd4;
+        display: inline-block;
+        padding-bottom: 5px;
+      }
+      p {
+        margin: 10px 0;
+        color: #555;
+        line-height: 1.6;
+      }
+
+      ul {
+        margin-left: 20px;
+        color: #444;
+      }
+      ul li {
+        margin: 8px 0;
+        position: relative;
+        padding-left: 20px;
+      }
+      ul li::before {
+        content: "✔";
+        position: absolute;
+        left: 0;
+        color: #00bcd4;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+      }
+      th,
+      td {
+        padding: 12px;
+        text-align: center;
+      }
+      th {
+        background: #00bcd4;
+        color: #fff;
+      }
+      td {
+        background: #f9f9f9;
+      }
+
+      .projects video,
+      .intro-video video {
+        width: 100%;
+        border-radius: 15px;
+        margin-top: 20px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+      }
+
+      form {
+        margin-top: 25px;
+        display: flex;
+        flex-direction: column;
+      }
+      input,
+      textarea {
+        margin: 10px 0;
+        padding: 12px;
+        border: 2px solid #00bcd4;
+        border-radius: 10px;
+        font-size: 1rem;
+        transition: 0.3s;
+      }
+      input:focus,
+      textarea:focus {
+        border-color: #006666;
+        outline: none;
+        box-shadow: 0 0 8px rgba(0, 102, 102, 0.3);
+      }
+      button {
+        padding: 12px;
+        background: #00bcd4;
+        color: white;
+        font-size: 1rem;
+        font-weight: bold;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: 0.3s ease;
+      }
+      button:hover {
+        background: #006666;
+        transform: scale(1.05);
+      }
+
+      .map {
+        margin-top: 25px;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          padding: 20px;
+        }
+        h1 {
+          font-size: 1.6rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="profile">
+        <img src="https://via.placeholder.com/150" alt="Student Photo" />
+        <h1>John Doe</h1>
+        <p>Computer Science Student | Web Developer | Tech Enthusiast</p>
+      </div>
+
+      <!-- 🎥 Intro Video -->
+      <h2>Introduction Video</h2>
+      <div class="intro-video">
+        <video controls width="100%">
+          <source
+            src="https://www.youtube.com/watch?v=Q1UHP7COHL8"
+            type="video/mp4"
+          />
+          <!-- Best for Chrome, Safari, Edge -->
+          <source
+            src="https://www.youtube.com/watch?v=Q1UHP7COHL8"
+            type="video/webm"
+          />
+          <!-- Best for Firefox, Opera -->
+          <source
+            src="https://www.youtube.com/watch?v=Q1UHP7COHL8"
+            type="video/ogg"
+          />
+          <!-- Older browsers -->.
+        </video>
+      </div>
+
+      <h2>About Me</h2>
+      <p>
+        Hello! I’m John, a passionate student who loves coding, creating
+        projects, and solving problems with technology. I specialize in
+        front-end development and enjoy building user-friendly designs.
+      </p>
+
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python & Java</li>
+        <li>React & Node.js</li>
+        <li>Database Management (MySQL, MongoDB)</li>
+      </ul>
+
+      <h2>Education</h2>
+      <table>
+        <tr>
+          <th>Year</th>
+          <th>Institution</th>
+          <th>Qualification</th>
+        </tr>
+        <tr>
+          <td>2022 - Present</td>
+          <td>XYZ University</td>
+          <td>BSc Computer Science</td>
+        </tr>
+        <tr>
+          <td>2020 - 2022</td>
+          <td>ABC High School</td>
+          <td>High School Diploma</td>
+        </tr>
+      </table>
+
+      <!-- 🎥 Project Video -->
+      <h2>Projects</h2>
+      <div class="projects">
+        <video controls width="100%">
+          <source
+            src="https://www.youtube.com/watch?v=Q1UHP7COHL8"
+            type="video/mp4"
+          />
+          <source
+            src="https://www.youtube.com/watch?v=Q1UHP7COHL8"
+            type="video/webm"
+          />
+          <source
+            src="https://www.youtube.com/watch?v=Q1UHP7COHL8"
+            type="video/ogg"
+          />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="map">
+        <iframe
+          src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="250"
+          frameborder="0"
+        ></iframe>
+      </div>
+    </div>
+  </body>
+</html>
